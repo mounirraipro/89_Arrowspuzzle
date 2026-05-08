@@ -1,0 +1,478 @@
+{
+  "name": "Arrows Puzzle",
+  "domain": "arrowspuzzle.com",
+  "slug": "arrowspuzzle",
+  "genre": "Puzzle",
+  "iframeUrl": "/game/index.html",
+  "seo": {
+    "title": "Arrows Puzzle Online - Free Logic Game, No Download",
+    "description": "Play Arrows Puzzle free in your browser. Move each arrow out of the grid, avoid collisions, and solve clean logic puzzles with no download or account.",
+    "keywords": [
+      "Arrows Puzzle",
+      "Arrows Puzzle online",
+      "free arrow puzzle game",
+      "logic puzzle browser game",
+      "arrow escape game",
+      "play puzzle no download"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Arrows Puzzle - Free Logic Game Online",
+    "heroSubtitle": "Clear the board by sending each arrow in the right direction. Simple rules, smart puzzles, no download.",
+    "lede": "Arrows Puzzle is a free browser logic game where every arrow has a direction and every move matters. Tap an arrow to send it forward, clear a path through the grid, and avoid crashing into other pieces.",
+    "stats": [
+      {
+        "value": "100+",
+        "label": "Logic Layouts"
+      },
+      {
+        "value": "1",
+        "label": "Clear Objective"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Forever"
+      }
+    ],
+    "about": {
+      "kicker": "What is Arrows Puzzle?",
+      "headline": "A clean spatial puzzle about timing, order, and clear paths.",
+      "paragraph1": "Arrows Puzzle gives you a grid filled with directional arrows. Each arrow can move only the way it points, so the challenge is deciding the correct order. Move one too early and it may collide; wait too long and another piece may block the path.",
+      "paragraph2": "Because the rules are easy to read, the game feels approachable from the first level. The depth comes from planning: scan the board, find the open exits, remove safe arrows first, then unlock tighter clusters step by step."
+    },
+    "howToPlay": {
+      "headline": "Move every arrow without a collision.",
+      "subheading": "The best solutions come from reading the board before making the first tap."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page. Arrows Puzzle loads in your browser with no install, login, or setup."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Directions",
+        "desc": "Look at where each arrow points and identify which pieces already have a clear path out of the grid."
+      },
+      {
+        "icon": "refresh",
+        "title": "Clear Safe Moves First",
+        "desc": "Tap arrows that can leave without hitting anything. Each cleared arrow opens space for the next decision."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Untangle Clusters",
+        "desc": "When arrows block one another, work backward from the exits and remove the pieces in the cleanest order."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Finish the Board",
+        "desc": "Clear every arrow to complete the puzzle, then move to a denser layout with new patterns."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Intermediate",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Advanced",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Expert",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Master",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Open the Play page and start solving in seconds. No download, account, or app store required."
+      },
+      {
+        "icon": "target",
+        "title": "Logic-First Challenge",
+        "desc": "Every board is about order and spatial awareness, not reflexes or luck."
+      },
+      {
+        "icon": "device",
+        "title": "Touch and Mouse Controls",
+        "desc": "Tap on mobile or click on desktop. The single-action control scheme works naturally on any screen."
+      },
+      {
+        "icon": "image",
+        "title": "Minimal Visuals",
+        "desc": "Clear arrows, readable spacing, and a clean board make it easy to focus on the puzzle state."
+      },
+      {
+        "icon": "shield",
+        "title": "Safe for All Ages",
+        "desc": "No violence, no chat, and no account features. Just a self-contained logic puzzle."
+      },
+      {
+        "icon": "music",
+        "title": "Short Session Friendly",
+        "desc": "Most boards can be solved in a few minutes, making the game easy to revisit during breaks."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Arrows Puzzle?",
+        "a": "Arrows Puzzle is a free browser logic game where you move directional arrows out of a grid without letting them collide."
+      },
+      {
+        "q": "Is Arrows Puzzle free?",
+        "a": "Yes. Arrows Puzzle is free to play and does not require a paid account or download."
+      },
+      {
+        "q": "Does Arrows Puzzle work on mobile?",
+        "a": "Yes. The game works with touch controls on mobile and mouse controls on desktop."
+      },
+      {
+        "q": "How do I win a level?",
+        "a": "Clear every arrow from the board. The key is choosing the correct order so each arrow has a safe path."
+      },
+      {
+        "q": "Is Arrows Puzzle safe for kids?",
+        "a": "Yes. The game is non-violent and does not include chat or social features."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No account is needed. Open the Play page and start solving immediately."
+      }
+    ],
+    "cta": {
+      "headline": "Clear the board one smart move at a time.",
+      "subtext": "No signup, no download. Open Arrows Puzzle and start solving now."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three steps to your first solved board",
+    "steps": [
+      {
+        "title": "Open Arrows Puzzle",
+        "desc": "Visit the Play page and wait for the board to load directly in your browser."
+      },
+      {
+        "title": "Find Clear Paths",
+        "desc": "Identify arrows that can leave the grid immediately, then use those moves to create space."
+      },
+      {
+        "title": "Solve the Order",
+        "desc": "Work through the remaining arrows carefully until the board is completely empty."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Is Arrows Puzzle really free?",
+        "a": "Yes! Arrows Puzzle is 100% free to play. No downloads, no accounts, no hidden paywalls."
+      },
+      {
+        "q": "What devices can I play on?",
+        "a": "Arrows Puzzle works on any modern browser — desktop, tablet, or mobile."
+      },
+      {
+        "q": "How does the game work?",
+        "a": "Open the Play page and follow the on-screen instructions to get started immediately."
+      },
+      {
+        "q": "How many levels are there?",
+        "a": "Arrows Puzzle features multiple levels across several categories, with more added regularly."
+      },
+      {
+        "q": "Can I play offline?",
+        "a": "Arrows Puzzle requires an internet connection to load. Once loaded, gameplay is smooth even on slower connections."
+      },
+      {
+        "q": "Is my progress saved?",
+        "a": "Progress is tracked locally in your browser. We are working on cloud save support."
+      },
+      {
+        "q": "Is Arrows Puzzle safe for children?",
+        "a": "Yes! Arrows Puzzle contains no violent or inappropriate content and does not collect personal data from children."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No account is ever required. Open the Play page and start immediately."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Arrows Puzzle is a unique browser game where Play Arrows Puzzle free online — no download, no account needed. It is easy to pick up but satisfying to master.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Navigate to the Play page. The game loads instantly — no install or account required."
+      },
+      {
+        "title": "Understand the Goal",
+        "desc": "Read the on-screen objective. Every level has a clear goal shown before you start."
+      },
+      {
+        "title": "Make Your First Move",
+        "desc": "Use touch or mouse to interact. The controls are intuitive from your very first try."
+      }
+    ],
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "Arrows Puzzle uses a unique mechanic that rewards careful thinking and pattern recognition. The more you play, the better you get."
+    },
+    "difficultyProgression": "Early levels introduce the basics. As you progress, new challenges and mechanics are added to keep things fresh and engaging.",
+    "tips": [
+      {
+        "title": "Take your time",
+        "desc": "Rushing leads to mistakes. Plan your moves before acting."
+      },
+      {
+        "title": "Learn the patterns",
+        "desc": "Each level has repeating patterns you can recognise and exploit."
+      },
+      {
+        "title": "Use every tool available",
+        "desc": "Make sure you use every mechanic the game offers to your advantage."
+      },
+      {
+        "title": "Practice consistently",
+        "desc": "Short regular sessions are more effective than long infrequent ones."
+      },
+      {
+        "title": "Stay focused",
+        "desc": "Minimise distractions to perform at your best each session."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides &amp; Strategy",
+    "subheading": "In-depth articles to help you play better and enjoy Arrows Puzzle more.",
+    "introParagraph": "Explore practical guides on strategy, tips, and everything about Arrows Puzzle. Every article is written to be useful first.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Arrows Puzzle: A Complete Beginner's Guide",
+        "excerpt": "Everything you need to know to start playing and enjoying Arrows Puzzle right away.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "🗺️",
+        "sections": [
+          {
+            "heading": "What Is Arrows Puzzle?",
+            "paragraphs": [
+              "Arrows Puzzle is a free browser-based game that you can play instantly — no download, no account, no payment required.",
+              "The game is designed to be accessible for all ages and skill levels, with a progressive difficulty curve that keeps things fresh no matter how experienced you are."
+            ]
+          },
+          {
+            "heading": "How to Open the Game",
+            "paragraphs": [
+              "Simply visit the Play page on this site. The game loads directly in your browser — desktop, tablet, or mobile all work perfectly.",
+              "If it is your first time, take a moment to read the on-screen instructions before diving in. They will give you everything you need to get started."
+            ]
+          },
+          {
+            "heading": "Your First Five Minutes",
+            "paragraphs": [
+              "The first few levels are designed to introduce you to the core mechanics without overwhelming you. Play through them without worrying about your score.",
+              "Once you have finished the first level, you will have a solid understanding of the controls and objectives. Everything else builds naturally from there."
+            ]
+          },
+          {
+            "heading": "Ready to Play?",
+            "paragraphs": [
+              "Now that you know the basics, head to the Play page and jump in. Good luck — and have fun!"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Top Tips & Tricks for Arrows Puzzle",
+        "excerpt": "Proven strategies to improve your game, avoid common mistakes, and reach new high scores.",
+        "category": "Strategy",
+        "readTime": "7 min read",
+        "date": "2026-01-05",
+        "icon": "💡",
+        "sections": [
+          {
+            "heading": "Master the Fundamentals First",
+            "paragraphs": [
+              "Before trying advanced strategies, make sure you have fully understood the core mechanic. Every expert technique builds on a solid foundation.",
+              "Spend time in the early levels experimenting with different approaches. There is no penalty for retrying, and each attempt teaches you something new."
+            ]
+          },
+          {
+            "heading": "Think Before You Act",
+            "paragraphs": [
+              "The biggest mistake beginners make is rushing. Take a moment to survey the board before making your move.",
+              "Planning two or three moves ahead dramatically reduces mistakes and leads to much higher scores."
+            ]
+          },
+          {
+            "heading": "Recognise Patterns Early",
+            "paragraphs": [
+              "Most levels in Arrows Puzzle follow recognisable patterns. Once you spot these patterns, you can respond to them automatically rather than thinking from scratch every time.",
+              "Keep a mental note of what worked in previous levels. Similar patterns appear throughout the game."
+            ]
+          },
+          {
+            "heading": "Use All Available Mechanics",
+            "paragraphs": [
+              "Make sure you understand every tool the game gives you. Players who use all available mechanics consistently outperform those who rely on one approach.",
+              "Experiment with different combinations until you find strategies that feel natural and effective for your play style."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "game-benefits",
+        "title": "The Cognitive Benefits of Playing Arrows Puzzle",
+        "excerpt": "What science says about how browser games like Arrows Puzzle benefit the brain and improve focus.",
+        "category": "Science",
+        "readTime": "6 min read",
+        "date": "2026-01-10",
+        "icon": "🧠",
+        "sections": [
+          {
+            "heading": "Games and the Brain",
+            "paragraphs": [
+              "Research consistently shows that puzzle and strategy games engage multiple cognitive systems simultaneously — including working memory, spatial reasoning, and executive function.",
+              "Arrows Puzzle is particularly good at training focused attention, as each level requires sustained concentration to solve effectively."
+            ]
+          },
+          {
+            "heading": "Improved Problem-Solving",
+            "paragraphs": [
+              "Every level in Arrows Puzzle presents a unique problem to solve. Regular play builds a mental toolkit of strategies that can transfer to real-world decision-making.",
+              "Studies on game-based learning suggest that players who regularly engage with logic-based games show measurable improvements in planning and strategic thinking."
+            ]
+          },
+          {
+            "heading": "Stress Relief Through Flow",
+            "paragraphs": [
+              "Psychologist Mihaly Csikszentmihalyi described 'flow' as a state of complete absorption in a challenging task. Browser games like Arrows Puzzle are particularly good at inducing flow states.",
+              "When you are fully absorbed in a game, the brain suppresses activity in the default mode network — the region associated with rumination and stress. A 15-minute session can act as a genuine mental reset."
+            ]
+          },
+          {
+            "heading": "Safe Screen Time",
+            "paragraphs": [
+              "Not all screen time is equal. Active, goal-directed game play is fundamentally different from passive scrolling. Arrows Puzzle keeps the brain engaged rather than numbed.",
+              "For children especially, puzzle and logic games provide structured cognitive challenge that supports development rather than hindering it."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-improve",
+        "title": "How to Get Better at Arrows Puzzle: 10 Skills That Actually Help",
+        "excerpt": "A practical guide to improving your performance, spotting patterns faster, and solving levels with less frustration.",
+        "category": "Strategy",
+        "readTime": "8 min read",
+        "date": "2026-01-15",
+        "icon": "📈",
+        "sections": [
+          {
+            "heading": "Focus on Consistency, Not Speed",
+            "paragraphs": [
+              "The fastest players are not necessarily the best players. Speed comes naturally after you have mastered the mechanics — trying to rush before that point leads to avoidable errors.",
+              "Aim for consistent, accurate play first. Speed will follow automatically as your familiarity with the game grows."
+            ]
+          },
+          {
+            "heading": "Analyse Your Mistakes",
+            "paragraphs": [
+              "When you fail a level, resist the urge to immediately retry. Take ten seconds to understand what went wrong.",
+              "Most mistakes in Arrows Puzzle come from the same few patterns: rushing, missing an obvious option, or failing to plan ahead. Identifying which error you made allows you to correct it."
+            ]
+          },
+          {
+            "heading": "Build a Personal Strategy",
+            "paragraphs": [
+              "Every experienced player develops their own approach. Experiment freely in early levels to discover what works best for you.",
+              "Once you have found an approach that feels natural, refine it rather than starting over. Small improvements to a working strategy outperform frequent complete strategy changes."
+            ]
+          },
+          {
+            "heading": "Play Regularly in Short Sessions",
+            "paragraphs": [
+              "Research on skill acquisition shows that frequent short practice sessions outperform infrequent long sessions. Even ten minutes a day will lead to measurable improvement over time.",
+              "Arrows Puzzle is perfectly suited to this approach — each level is short enough to complete in a single focused session."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parents-guide",
+        "title": "Arrows Puzzle for Kids: A Parent's Complete Guide",
+        "excerpt": "Everything parents need to know about Arrows Puzzle — safety, benefits, and how to get the most out of screen time.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "👨‍👩‍👧",
+        "sections": [
+          {
+            "heading": "Is Arrows Puzzle Safe for Children?",
+            "paragraphs": [
+              "Arrows Puzzle is designed to be fully safe for players of all ages. There are no social features, no user-generated content, no chat rooms, and no in-app purchases.",
+              "The game does not collect personal data from children and does not require account creation of any kind. Your child can play anonymously and safely."
+            ]
+          },
+          {
+            "heading": "What Will My Child Learn?",
+            "paragraphs": [
+              "Games like Arrows Puzzle build real cognitive skills: problem-solving, pattern recognition, sustained attention, and strategic thinking.",
+              "Unlike passive screen time, puzzle and logic games require active mental engagement — which research suggests is significantly more beneficial for child development."
+            ]
+          },
+          {
+            "heading": "Tips for Healthy Screen Time",
+            "paragraphs": [
+              "Set a clear time limit before your child starts playing — 20 to 30 minutes per session is a healthy guideline for most age groups.",
+              "Consider playing together occasionally. Games like Arrows Puzzle are excellent for collaborative play, and playing together allows you to guide your child's problem-solving approach."
+            ]
+          },
+          {
+            "heading": "COPPA Compliance",
+            "paragraphs": [
+              "Arrows Puzzle is designed to comply with the Children's Online Privacy Protection Act (COPPA). We do not knowingly collect personal information from children under 13.",
+              "If you have any concerns about your child's experience, please visit our Parents & Safety page or contact us directly."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "embedUrl": "https://html5.gamemonetize.co/42hehm7fh1gph6uc9lkwlcfyaf8xctdo/",
+  "embedSource": "GameMonetize - Arrows Escape"
+}
